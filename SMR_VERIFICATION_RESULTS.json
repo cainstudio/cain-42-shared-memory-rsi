@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest signature\nPASS file hashes (19)\nPASS merkle root\nPASS status line\nPASS zero model calls\nPASS zero weights\nPASS memory signatures and chains (176 rows)\nPASS arm statistics recomputed (6 arms)\nPASS H1 compounding AUC\nPASS H2 sealed non-inferior, zero false\nPASS H3 speed at equal compute\nPASS H4 partition recovery\nPASS H5 integrity + no authority\nPASS H6 replication\nPASS verdict recomputed\nPASS partition wrote exactly 40 rows, refused 8\nPASS shared wrote 48 rows\nPASS poison claim refuted by re-run\nPASS external review not claimed\n19/19 checks",
+ "passed": true
+}

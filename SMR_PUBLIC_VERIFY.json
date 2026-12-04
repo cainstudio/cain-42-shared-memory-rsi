@@ -1,0 +1,140 @@
+{
+ "schema": "cain42.smr.public.v1",
+ "checks": 33,
+ "passed": 33,
+ "all_pass": true,
+ "results": [
+  {
+   "check": "cainstudio page 200",
+   "ok": true
+  },
+  {
+   "check": "cainstudio status line",
+   "ok": true
+  },
+  {
+   "check": "cainstudio verdict",
+   "ok": true
+  },
+  {
+   "check": "cainstudio seal",
+   "ok": true
+  },
+  {
+   "check": "cainstudio snapshot 200",
+   "ok": true
+  },
+  {
+   "check": "cainstudio snapshot seal",
+   "ok": true
+  },
+  {
+   "check": "cainstudio homepage block",
+   "ok": true
+  },
+  {
+   "check": "cainstudio block below portal",
+   "ok": true
+  },
+  {
+   "check": "mcpgate page 200",
+   "ok": true
+  },
+  {
+   "check": "mcpgate status line",
+   "ok": true
+  },
+  {
+   "check": "mcpgate verdict",
+   "ok": true
+  },
+  {
+   "check": "mcpgate seal",
+   "ok": true
+  },
+  {
+   "check": "mcpgate snapshot 200",
+   "ok": true
+  },
+  {
+   "check": "mcpgate snapshot seal",
+   "ok": true
+  },
+  {
+   "check": "mcpgate homepage block",
+   "ok": true
+  },
+  {
+   "check": "mcpgate block below portal",
+   "ok": true
+  },
+  {
+   "check": "clawx page 200",
+   "ok": true
+  },
+  {
+   "check": "clawx status line",
+   "ok": true
+  },
+  {
+   "check": "clawx verdict",
+   "ok": true
+  },
+  {
+   "check": "clawx seal",
+   "ok": true
+  },
+  {
+   "check": "clawx snapshot 200",
+   "ok": true
+  },
+  {
+   "check": "clawx snapshot seal",
+   "ok": true
+  },
+  {
+   "check": "clawx homepage block",
+   "ok": true
+  },
+  {
+   "check": "clawx block below portal",
+   "ok": true
+  },
+  {
+   "check": "huggingface page 200",
+   "ok": true
+  },
+  {
+   "check": "huggingface status line",
+   "ok": true
+  },
+  {
+   "check": "huggingface verdict",
+   "ok": true
+  },
+  {
+   "check": "huggingface seal",
+   "ok": true
+  },
+  {
+   "check": "huggingface snapshot 200",
+   "ok": true
+  },
+  {
+   "check": "huggingface snapshot seal",
+   "ok": true
+  },
+  {
+   "check": "huggingface homepage block",
+   "ok": true
+  },
+  {
+   "check": "bundle run report reachable",
+   "ok": true
+  },
+  {
+   "check": "claim C-SMR present",
+   "ok": true
+  }
+ ]
+}
